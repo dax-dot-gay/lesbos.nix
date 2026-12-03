@@ -350,9 +350,13 @@
                             path = ./hosts/srv-sharing;
                             name = "srv-sharing";
                             tags = [
+                                "lesbos.nix"
+                                "services"
                                 # Add tags here
                             ];
                             modules = [
+                                ./modules/volumes
+                                ./modules/backups
                                 # Add extra modules here
                             ];
                             extraSpecialArgs = {
