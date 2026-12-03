@@ -201,6 +201,15 @@ in
                     recommendedProxySettings = true;
                 };
             };
+            "share.dax.gay" = {
+                enableACME = true;
+                forceSSL = true;
+                locations."/" = {
+                    proxyPass = "http://${clients.srv-sharing.address}:24424";
+                    proxyWebsockets = true;
+                    recommendedProxySettings = true;
+                };
+            };
         };
     };
 }
