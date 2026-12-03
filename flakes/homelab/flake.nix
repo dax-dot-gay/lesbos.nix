@@ -35,7 +35,12 @@
     };
 
     outputs =
-        { self, lesbos-common, nixpkgs-unstable, ... }@inputs:
+        {
+            self,
+            lesbos-common,
+            nixpkgs-unstable,
+            ...
+        }@inputs:
         lesbos-common.lib.hydrateFlake
             {
                 inherit self inputs;
@@ -336,6 +341,21 @@
                             ];
                             extraSpecialArgs = {
                                 pkgs-unstable = nixpkgs-unstable.legacyPackages.${system};
+                                # Add extra specialArgs here
+                            };
+                        };
+                        srv-sharing = {
+                            inherit self;
+                            id = 518;
+                            path = ./hosts/srv-sharing;
+                            name = "srv-sharing";
+                            tags = [
+                                # Add tags here
+                            ];
+                            modules = [
+                                # Add extra modules here
+                            ];
+                            extraSpecialArgs = {
                                 # Add extra specialArgs here
                             };
                         };

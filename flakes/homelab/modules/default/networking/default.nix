@@ -229,6 +229,14 @@
                     "immich.srv"
                 ];
             };
+            srv-sharing = {
+                description = "User-facing file sharing";
+                address = "192.168.64.28";
+                dns = [
+                    "srv-sharing.lesbos.nix"
+                    "sharing.srv"
+                ];
+            };
         };
     };
 }

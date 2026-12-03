@@ -81,6 +81,7 @@
             srv-misc = {};
             peer-samantha = {};
             srv-immich = {};
+            srv-sharing = {};
         };
     };
 }

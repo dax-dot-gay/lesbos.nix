@@ -16,6 +16,7 @@ keys:
     - &homelab-host-srv-misc age172vrtv44uwqg33fhzvd5axumuhcakcj849mpj9tdke99z9upj4wq8glw2y
     - &homelab-host-peer-samantha age1d9kk940etpucgfzm9cnuwyn0tjq5kkt5s88xjcn6z4pvs26c59pq5yx05t
     - &homelab-host-srv-immich age1lrm3rdeunh02866tw4k2mcsx8du8d3fyxj7esrwvfrr7p6kpgdvsvcupcq
+    - &homelab-host-srv-sharing age1gcld3zz536kaacjyl0pjvh0dyzr2x77kjf6ahz3r55wl7w74yqfqmsvcck
     # @add:key-def
 
 creation_rules:
@@ -39,6 +40,7 @@ creation_rules:
           - *homelab-host-srv-misc
           - *homelab-host-peer-samantha
           - *homelab-host-srv-immich
+          - *homelab-host-srv-sharing
           # @add:key-ref
   - path_regex: secrets/homelab/global.yaml$
     key_groups:
@@ -60,6 +62,7 @@ creation_rules:
           - *homelab-host-srv-misc
           - *homelab-host-peer-samantha
           - *homelab-host-srv-immich
+          - *homelab-host-srv-sharing
           # @add:homelab:key-ref
   - path_regex: secrets/personal/global.yaml$
     key_groups:
@@ -146,4 +149,9 @@ creation_rules:
       - age:
           - *root
           - *homelab-host-srv-immich
+  - path_regex: secrets/homelab/per-system/srv-sharing/system.yaml$
+    key_groups:
+      - age:
+          - *root
+          - *homelab-host-srv-sharing
   # @add:new-path
