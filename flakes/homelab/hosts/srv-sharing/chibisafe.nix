@@ -44,7 +44,6 @@
             "/chibisafe/uploads:/app/uploads"
         ];
         ports = [ "0.0.0.0:24424:24424" ];
-        user = "1000:1000";
         serviceName = "podman-chibisafe";
     };
 
