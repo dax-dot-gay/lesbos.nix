@@ -31,7 +31,7 @@
 
     virtualisation.oci-containers.backend = "podman";
     virtualisation.oci-containers.containers.chibisafe = {
-        image = "ghcr.io/chibisafe/chibisafe:latest";
+        image = "ghcr.io/chibisafe/chibisafe:dev";
         environmentFiles = [
             config.sops.templates."chibisafe.env".path
         ];
