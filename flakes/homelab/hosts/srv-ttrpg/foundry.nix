@@ -37,6 +37,9 @@
             environment = {
                 FOUNDRY_TELEMETRY = "true";
                 TZ = "America/New_York";
+                FOUNDRY_HOSTNAME = "foundry.dax.gay";
+                FOUNDRY_PROXY_PORT = "443";
+                FOUNDRY_PROXY_SSL = "true";
             };
         };
     };
